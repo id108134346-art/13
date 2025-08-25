@@ -1,0 +1,26 @@
+<!-- Example AndroidManifest.xml with NO internet permissions -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.kidbankplus">
+
+    <application
+        android:label="KidBank Plus"
+        android:usesCleartextTraffic="false"
+        android:allowBackup="true"
+        android:supportsRtl="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Flutter tooling adds normal configs here. -->
+    </application>
+
+    <!-- NOTE: No INTERNET or ACCESS_NETWORK_STATE permissions -->
+</manifest>
